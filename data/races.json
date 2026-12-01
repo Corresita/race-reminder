@@ -862,8 +862,8 @@
     "entryRequirement": null,
     "officialUrl": "https://kodiak.utmb.world",
     "observed": {
-      "status": "registration_closed",
-      "checkedAt": "2026-11-04T19:48:03.372Z"
+      "status": "registration_open",
+      "checkedAt": "2026-12-01T19:21:46.403Z"
     },
     "distancesKm": [
       6,
@@ -1033,15 +1033,15 @@
     "series": "utmb-world-series",
     "organizer": null,
     "country": "Argentina",
-    "raceDate": "2026-11-18",
+    "raceDate": "2027-11-17",
     "registrationOpens": null,
     "registrationCloses": null,
     "registrationType": "fcfs",
     "entryRequirement": null,
     "officialUrl": "https://bariloche.utmb.world",
     "observed": {
-      "status": "registration_sold_out",
-      "checkedAt": "2026-09-21T21:59:43.325Z"
+      "status": "available_soon",
+      "checkedAt": "2026-12-01T19:21:46.403Z"
     },
     "distancesKm": [
       13,
@@ -1050,8 +1050,7 @@
       58,
       91,
       131
-    ],
-    "soldOut": true
+    ]
   },
   {
     "id": "chiang-mai-thailand",
@@ -1076,9 +1075,8 @@
       20,
       26,
       57,
-      63,
-      100,
-      173
+      94,
+      167
     ]
   },
   {
