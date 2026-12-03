@@ -1405,8 +1405,8 @@
     "entryRequirement": null,
     "officialUrl": "https://alsace.utmb.world",
     "observed": {
-      "status": "registration_open",
-      "checkedAt": "2026-08-04T09:07:05.638Z"
+      "status": "registration_sold_out",
+      "checkedAt": "2026-12-03T18:12:48.788Z"
     },
     "distancesKm": [
       11,
@@ -1415,7 +1415,8 @@
       47,
       108,
       158
-    ]
+    ],
+    "soldOut": true
   },
   {
     "id": "ultra-trail-australia",
