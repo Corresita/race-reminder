@@ -1041,13 +1041,13 @@
     "entryRequirement": null,
     "officialUrl": "https://bariloche.utmb.world",
     "observed": {
-      "status": "available_soon",
-      "checkedAt": "2026-12-01T19:21:46.403Z"
+      "status": "registration_closed",
+      "checkedAt": "2026-12-11T05:54:35.831Z"
     },
     "distancesKm": [
       13,
       22,
-      39,
+      36,
       57,
       91,
       131
