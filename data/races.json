@@ -1041,8 +1041,8 @@
     "entryRequirement": null,
     "officialUrl": "https://bariloche.utmb.world",
     "observed": {
-      "status": "registration_closed",
-      "checkedAt": "2026-12-11T05:54:35.831Z"
+      "status": "registration_sold_out",
+      "checkedAt": "2026-12-13T06:26:54.152Z"
     },
     "distancesKm": [
       13,
@@ -1051,7 +1051,8 @@
       57,
       91,
       131
-    ]
+    ],
+    "soldOut": true
   },
   {
     "id": "chiang-mai-thailand",
