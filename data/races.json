@@ -1088,15 +1088,15 @@
     "series": "utmb-world-series",
     "organizer": null,
     "country": "Australia",
-    "raceDate": "2026-11-27T06:00:00+11:00",
+    "raceDate": "2027-11-25",
     "registrationOpens": "2026-03-12T11:00:00+11:00",
     "registrationCloses": null,
     "registrationType": "fcfs",
     "entryRequirement": "UTMB Index",
     "officialUrl": "https://kosciuszko.utmb.world/",
     "observed": {
-      "status": "registration_sold_out",
-      "checkedAt": "2026-08-07T00:15:50.877Z"
+      "status": "available_soon",
+      "checkedAt": "2026-12-16T05:58:39.912Z"
     },
     "entryNotes": "No announced closing date — open until each distance sells out.",
     "distancesKm": [
@@ -1104,8 +1104,7 @@
       50,
       106,
       161
-    ],
-    "soldOut": true
+    ]
   },
   {
     "id": "oman",
